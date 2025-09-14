@@ -2,10 +2,10 @@ This wiki is a guide on how to make mods using Lunar Tear. I may forget to updat
 
 ## Index  
 
-Textures - [Loose Textures](Loose%20Textures.md), [Custom Archives](Custom%20Archives.md)  
-Scripting - [Scripts](Scripts.md), [Game Lua API](Game%20Lua%20API.md), [LT Lua API](LT%20Lua%20API.md)  
-Plugins - [Plugins](Plugins.md)  
-Tables - [Tables](Tables.md)  
+Textures - [[Loose Textures]], [[Custom Archives]]  
+Scripting - [[Scripts]], [[Game Lua API]], [[LT Lua API]]  
+Plugins - [[Plugins]]  
+Tables - [[Tables]] 
 
 ## Example mods
 
