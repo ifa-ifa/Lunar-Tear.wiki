@@ -1,7 +1,7 @@
 
 This wiki is a guide on how to make mods using Lunar Tear. I may forget to update it sometimes so if you need help either create an issue or ask me on discord (@iiiba)
 
-#### Index  
+## Index  
 
 Textures - [[Loose Textures]], [[Custom Archives]]  
 Scripting - [[Scripts]], [[Game Lua API]], [[LT Lua API]]  
