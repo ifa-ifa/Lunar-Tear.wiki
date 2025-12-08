@@ -1,6 +1,6 @@
 You can create custom archives to mod any asset. For textures, this is superior to the old method of loose texture loading as it allows higher resolutions. It could also be used for otehr assets like meshes and animations, but no tools exist to create them.
 
-This is very new and untested, but here is a quick rundown for textures, copy pasted from a very late night discord message:
+here is a quick rundown for textures. For any other type of file its the same just follow from the second half of the guide:
 
 1) find the texture you want to modify and which pack it is in.  
 the tool has a feature for that like this `UnsealedVerses.exe find-entry path/to/extracted/files/ kaine010_cloth1_mt.orm.rtex`  
