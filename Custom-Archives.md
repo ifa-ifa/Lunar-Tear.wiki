@@ -1,4 +1,4 @@
-You can create custom archives to mod any asset. For textures, this is superior to the old method of loose texture loading as it allows higher resolutions. It could also be used for otehr assets like meshes and animations, but no tools exist to create them.
+You can create custom archives to mod any asset. For textures, this is superior to the old method of loose texture loading as it allows higher resolutions. (It could also be used for any other game assets, just follow the second half of the steps below.)
 
 here is a quick rundown for textures. For any other type of file its the same just follow from the second half of the guide:
 
