@@ -34,6 +34,13 @@ This is virtually untested and has not been used for any mod except this proof o
 
 Create your mod as a folder. To see where the differnet types of file should go, see the corresponding pages on this wiki. By default the mod name is the folder name. Mod names, wherever determined by folder name or manifest, must be unique. Duplicates will not be loaded. If multiple mods try loose load the same texture or table, the file from the alphebetically last mod will be loaded.
 
+## Licensing
+
+Lunar Tear Loader is licensed under GPL-2.0. If you distribute a plugin that uses the Lunar Tear Plugin API, the plugin must be open source and licensed under GPL-2.0 or compatible license. Other mods, even ones that use Lua bindings exposed by Lunar Tear, do not have this requirement.
+
+## Config
+
+If you create a config.ini file in your mods root directory you can access it using the C and Lua apis.
 
 ## Manifest
 
@@ -45,9 +52,6 @@ OPTIONAL - create a `manifest.json` to decouple the folder name form the mod nam
 	"Name" : "MyMod"
 }
 ```
-
-Stick to alphanumeric characters (a-z, A-Z, 0-9), hyphens (-) and underscores (_) for the name.
-
 
 This is entirely optional and likely unnecessary for most cases. But it is useful as it makes api functions like `_LTIsModLoaded()` behave consisently. Even more optionally, define more fields like:
 
@@ -63,9 +67,7 @@ This is entirely optional and likely unnecessary for most cases. But it is usefu
 
 You can use whatever characters you like for these fields. They are not read by the loader, they are for users convenience.
 
-## Config
 
-If you create a config.ini file in your mods root directory you can access it using the C and Lua apis.
 
 
 
