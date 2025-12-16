@@ -14,7 +14,7 @@ Create your mod as a folder. By default the mod name is the folder name. Mod nam
 
 ## Licensing
 
-Lunar Tear Loader is licensed under GPL-2.0. If you distribute a plugin that uses the Lunar Tear Plugin API, the plugin must be open source and licensed under GPL-2.0 or compatible license. Other mods, even ones that use Lua bindings exposed by Lunar Tear, do not have this requirement.
+Lunar Tear Loader is licensed under GPL-2. If you distribute a plugin that uses the Lunar Tear Plugin API, the plugin must be open source and licensed under GPL-2 or compatible license. Other mods, even ones that use Lua bindings exposed by Lunar Tear, do not have this requirement.
 
 ## Config
 
