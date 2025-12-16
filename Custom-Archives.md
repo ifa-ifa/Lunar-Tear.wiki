@@ -1,7 +1,5 @@
 You can create custom archives to mod any asset. For textures, this is superior to the old method of loose texture injection as it allows higher resolutions. (It could also be used for any other game assets, just follow the second half of the steps below.)
 
-here is a quick rundown for textures. For any other type of file its the same just follow from the second half of the guide:
-
 1) find the texture you want to modify and which pack it is in.  
 the tool has a feature for that like this `UnsealedVerses.exe find-entry path/to/extracted/files/ kaine010_cloth1_mt.orm.rtex`  
 and it will tell you its in `chara/npc/kaine/kaine010/tex_kaine010`    
