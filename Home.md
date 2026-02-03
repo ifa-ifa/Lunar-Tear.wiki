@@ -6,15 +6,11 @@ Textures - [[Loose Textures]], [[Custom Archives]]
 Scripting - [[Scripts]], [[Game Lua API]], [[LT Lua API]]  
 Plugins - [[Plugins]]  
 Tables - [[Tables]] 
+Any other assets - [[Custom Archives]]  
 
 ## Preparing a mod
 
-
 Create your mod as a folder. By default the mod name is the folder name. Mod names, wherever determined by folder name or manifest, must be unique. Duplicates will not be loaded. If multiple mods contain the same assets, the file from the alphabetically last mod will be favoured.
-
-## Licensing
-
-Lunar Tear Loader is licensed under GPL-2. If you distribute a plugin that uses the Lunar Tear Plugin API, the plugin must be open source and licensed under GPL-2 or compatible license. Other mods, even ones that use Lua bindings exposed by Lunar Tear, do not have this requirement.
 
 ## Config
 
@@ -43,17 +39,7 @@ This is entirely optional and likely unnecessary for most cases. But it is usefu
 }
 ```
 
+## Licensing
 
-
-
-
-
-
-
-
-
-
-
-
-If you need any help, there are example mods posted on the nexus page. Or message me or tag me in the Nier modding discord
+Lunar Tear Loader is licensed under GPL-2. If you distribute a plugin that uses the Lunar Tear Plugin API, the plugin must be open source and licensed under GPL-2 or compatible license. Other mods, even ones that use Lua bindings exposed by Lunar Tear, do not have this requirement.
 
